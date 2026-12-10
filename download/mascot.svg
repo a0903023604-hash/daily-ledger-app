@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <!-- 原創吉祥物：小雞「阿金」（廚師帽）＋ 小鴨「阿白」（綠圍裙）。配色：深綠 #2E5E3A、暖橙 #E07A1F、米白 #FBF6EC -->
+  <defs>
+    <radialGradient id="chickBody" cx="45%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#FFE27A"/>
+      <stop offset="1" stop-color="#FFC93C"/>
+    </radialGradient>
+    <radialGradient id="duckBody" cx="45%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F3EBDD"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 地面陰影 -->
+  <ellipse cx="106" cy="205" rx="62" ry="8" fill="#2E5E3A" opacity="0.12"/>
+  <ellipse cx="222" cy="205" rx="60" ry="8" fill="#2E5E3A" opacity="0.12"/>
+
+  <!-- ================= 小雞 ================= -->
+  <g id="chick">
+    <!-- 腳 -->
+    <path d="M90 192 v10 M84 202 h12 M122 192 v10 M116 202 h12" stroke="#E07A1F" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- 身體（頭身一體的圓糰） -->
+    <ellipse cx="106" cy="140" rx="60" ry="58" fill="url(#chickBody)"/>
+    <!-- 翅膀 -->
+    <path d="M50 146 q-14 6 -8 22 q10 -2 18 -10 z" fill="#F7B92C"/>
+    <path d="M162 146 q14 6 8 22 q-10 -2 -18 -10 z" fill="#F7B92C"/>
+    <!-- 廚師帽：先畫外框，再蓋白色填色，只留外輪廓 -->
+    <g stroke="#E3D8C3" stroke-width="5">
+      <circle cx="86" cy="72" r="15"/><circle cx="106" cy="61" r="18"/><circle cx="126" cy="72" r="15"/>
+      <rect x="78" y="74" width="56" height="20" rx="4"/>
+    </g>
+    <g fill="#FFFFFF">
+      <circle cx="86" cy="72" r="15"/><circle cx="106" cy="61" r="18"/><circle cx="126" cy="72" r="15"/>
+      <rect x="78" y="74" width="56" height="20" rx="4"/>
+    </g>
+    <path d="M80 86 h52" stroke="#E3D8C3" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- 眼睛（眨眼動畫用 class） -->
+    <g class="eyes">
+      <ellipse cx="88" cy="128" rx="6.5" ry="8" fill="#3A2A1A"/>
+      <ellipse cx="124" cy="128" rx="6.5" ry="8" fill="#3A2A1A"/>
+      <circle cx="90" cy="125" r="2.4" fill="#FFFFFF"/>
+      <circle cx="126" cy="125" r="2.4" fill="#FFFFFF"/>
+    </g>
+    <!-- 腮紅 -->
+    <ellipse cx="76" cy="144" rx="9" ry="5.5" fill="#FF9E80" opacity="0.7"/>
+    <ellipse cx="136" cy="144" rx="9" ry="5.5" fill="#FF9E80" opacity="0.7"/>
+    <!-- 嘴 -->
+    <path d="M98 140 q8 -6 16 0 q-8 9 -16 0 z" fill="#E07A1F"/>
+    <!-- 微笑線 -->
+    <path d="M101 147 q5 4 10 0" stroke="#B85E12" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- ================= 小鴨 ================= -->
+  <g id="duck">
+    <!-- 腳（鴨掌） -->
+    <path d="M208 190 v9 M238 190 v9" stroke="#E07A1F" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="208" cy="202" rx="11" ry="4.5" fill="#E07A1F"/>
+    <ellipse cx="238" cy="202" rx="11" ry="4.5" fill="#E07A1F"/>
+    <!-- 身體 -->
+    <ellipse cx="222" cy="140" rx="58" ry="56" fill="url(#duckBody)" stroke="#E8DFCF" stroke-width="2"/>
+    <!-- 頭頂呆毛 -->
+    <path d="M220 86 q-4 -14 6 -18 q-2 8 4 12" fill="#F3EBDD" stroke="#E8DFCF" stroke-width="2"/>
+    <!-- 綠圍裙 -->
+    <path d="M186 150 q36 -8 72 0 l-6 40 q-30 10 -60 0 z" fill="#2E5E3A"/>
+    <path d="M190 152 L176 140 M254 152 L268 140" stroke="#2E5E3A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- 圍裙口袋與愛心 -->
+    <rect x="208" y="164" width="28" height="18" rx="5" fill="#3E7A4C"/>
+    <path d="M222 178 l-6 -6 a3.5 3.5 0 0 1 6 -4 a3.5 3.5 0 0 1 6 4 z" fill="#E07A1F"/>
+    <!-- 翅膀 -->
+    <path d="M166 140 q-14 8 -6 22 q10 -4 14 -12 z" fill="#EFE5D3"/>
+    <path d="M278 140 q14 8 6 22 q-10 -4 -14 -12 z" fill="#EFE5D3"/>
+    <!-- 眼睛 -->
+    <g class="eyes">
+      <ellipse cx="204" cy="118" rx="6.5" ry="8" fill="#3A2A1A"/>
+      <ellipse cx="240" cy="118" rx="6.5" ry="8" fill="#3A2A1A"/>
+      <circle cx="206" cy="115" r="2.4" fill="#FFFFFF"/>
+      <circle cx="242" cy="115" r="2.4" fill="#FFFFFF"/>
+    </g>
+    <!-- 腮紅 -->
+    <ellipse cx="192" cy="134" rx="9" ry="5.5" fill="#FF9E80" opacity="0.6"/>
+    <ellipse cx="252" cy="134" rx="9" ry="5.5" fill="#FF9E80" opacity="0.6"/>
+    <!-- 扁嘴 -->
+    <ellipse cx="222" cy="134" rx="15" ry="8" fill="#F28C28"/>
+    <path d="M209 135 q13 5 26 0" stroke="#C7661A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
